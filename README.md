@@ -5,13 +5,28 @@ This is one of the three-part series of proof-of-concept projects with the prima
 ![image](/Documents/Images/IoT-Demo.jpg)
 Figure 1.  The summary of the IoT demo using OIIE standards. Included in this three-part series are ISBM-Publication-Provider and ISBM-Publication-Consumer, hosted in their respective repositories.
 
+# Project Status
+
+This repository contains the original proof-of-concept implementation of the ISBM 2.0 Server Adapter. The project successfully demonstrated the feasibility of exposing ISBM services through a server adapter backed by Microsoft Azure Service Bus.
+
+This repository will remain available as:
+
+   1. Historical reference
+   2. Educational resource
+   3. Behavioral baseline for compatibility
+   4. Migration reference
+
+Future development will continue in a new .NET 8 implementation. That future implementation will target serious proof-of-concept work, pilot deployments, pre-production readiness, improved architecture, and modern development practices.
+
 ### Contents
   
-   1. [Objectives](#Objectives)
-   2. [Project Information](#Project-Information)
-   3. [Before Running the Program](#Before-Running-the-Program)
-   4. [Useful Links](#Useful-Links)
-   5. [Quick Reference](#Quick-Reference)
+   1. [Project Status](#Project-Status)
+   2. [Objectives](#Objectives)
+   3. [Project Information](#Project-Information)
+   4. [Before Running the Program](#Before-Running-the-Program)
+   5. [Useful Links](#Useful-Links)
+   6. [Quick Reference](#Quick-Reference)
+   7. [Future Development](#Future-Development)
   
 ### Objectives
 
@@ -24,7 +39,7 @@ Figure 2.  This project focuses on the ISBM Server Adapter, which transforms the
 
 #### Version 0.2
 
-This proof-of-concept project implements only the essential interface and features for Publication to support this demo. The demo lacks channel security and only supports a single topic when opening the Subscription Session. It is intended to run solely on a local computer or devices within a local area network.
+This proof-of-concept project demonstrates only the essential interface and features for Publication to support this demo. The demo lacks channel security and only supports a single topic when opening the Subscription Session. It is intended to run solely on a local computer or devices within a local area network.
 
 Utilize the Swashbuckle page included in the ISBM 2.0 Adapter to create your own channel: http://yourlocalhost/swagger. A default channel "/services/general/publication" is included in the distributed database for this demo.
 
@@ -94,3 +109,9 @@ Make sure configurations are set properly in the Web.config
    2. ISBM - [International Society of Automation ISA-95 Message Service Model](https://openoandm.org/files/standards/ISBM-2.0.pdf)
    3. CCOM - [MIMOSA Common Conceptual Object Model](https://www.mimosa.org/mimosa-ccom/)
    4. BOD - [OAGIS Business Object Document](https://www.oagidocs.org/docs/)
+
+# Future Development
+
+Major feature development will occur in the upcoming .NET 8 implementation.
+
+This repository will continue to serve as the original reference implementation. The knowledge, lessons learned, and behavioral compatibility documented here will continue to guide future development.
