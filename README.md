@@ -1,5 +1,17 @@
 # ISBM-2.0-Server-Adapter
 
+> [!IMPORTANT]
+> **This project has been superseded by RapidRedPanda ISBM Host.**
+>
+> This repository is retained for historical and educational reference.
+>
+> For the current ISBM 2.0 server implementation, documentation,
+> and integration examples, please visit:
+>
+> **[RapidRedPanda-ISBM-Host](https://github.com/claire-wong/RapidRedPanda-ISBM-Host)**
+>
+> New users are encouraged to start with RapidRedPanda ISBM Host.
+
 This is one of the three-part series of proof-of-concept projects with the primary objective of constructing an interoperable IoT information cluster. The focus is on utilizing non-proprietary Open Industrial Interoperability Ecosystem (OIIE) open standards. Each project within this series explores key facets of building a cohesive and scalable IoT infrastructure, demonstrating the potential of OIIE standards in promoting interoperability in the interconnect world.
 
 ![image](/Documents/Images/IoT-Demo.jpg)
